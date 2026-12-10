@@ -9,7 +9,7 @@ deterministic.
 import os
 
 LINE = (
-    "No rush \u2014 I only dropped three leaves while you were out, "
+    "No rush, I only dropped three leaves while you were out, "
     "and the soil has been dry since Tuesday."
 )
 
